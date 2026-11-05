@@ -1197,7 +1197,7 @@ function initParticles() {
 
 // Contributor data - add new contributors here
 const contributorsData = [
-  { login: "baby-2016" },
+  { login: "baby2077" },
   { login: "K2cr2O1" },
   { login: "Allah-Ethan" },
   { login: "YaozhengyuSBZWX" },
