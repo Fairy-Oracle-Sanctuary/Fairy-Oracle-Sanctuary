@@ -3,63 +3,70 @@ const projectsData = [
   {
     id: 'kekkaiWorkshop',
     url: 'https://fkw.ora-san.org/',
-    image: 'images/kekkaiWorkshop.png',
+    image: 'images/kekkaiWorkshop.webp',
     tags: ['Video', 'Localization', 'AI', 'Automation'],
     category: 'free-software'
   },
   {
     id: 'easypeg',
     url: 'https://easypeg.ora-san.org/',
-    image: 'images/easypeg.png',
+    image: 'images/easypeg.webp',
     tags: ['Video', 'FFmpeg'],
     category: 'free-software'
   },
   {
+    id: 'jyxsj',
+    url: 'https://xsj.ora-san.org/',
+    image: 'images/jyxsj.webp',
+    tags: ['Game', 'STG', 'Danmaku'],
+    category: 'game'
+  },
+  {
     id: 'qtFluentWidgets',
     url: 'https://github.com/Fairy-Oracle-Sanctuary/Qt-Fluent-Widgets',
-    image: 'images/qtFluentWidgets.png',
+    image: 'images/qtFluentWidgets.webp',
     tags: ['C++', 'Qt', 'UI'],
     category: 'ui'
   },
   {
     id: 'pysideFluentWidgetsPro',
     url: 'https://github.com/Fairy-Oracle-Sanctuary/PySide6-Fluent-Widgets-Pro',
-    image: 'images/pysideFluentWidgetsPro.png',
+    image: 'images/pysideFluentWidgetsPro.webp',
     tags: ['Python', 'PySide6', 'UI'],
     category: 'ui'
   },
   {
     id: 'neoBotFramework',
     url: 'https://github.com/Fairy-Oracle-Sanctuary/NEO-Bot-Framework',
-    image: 'images/neoBotFramework.png',
+    image: 'images/neoBotFramework.webp',
     tags: ['Framework', 'Automation', 'TypeScript'],
     category: 'bot'
   },
   {
     id: "EX-FMBE-simulator",
     url: "https://github.com/Fairy-Oracle-Sanctuary/EX-FMBE-simulator",
-    image: 'images/EX-FMBE-simulator.png',
+    image: 'images/EX-FMBE-simulator.webp',
     tags: ["simulator", "Minecraft", "Command"],
     category: 'minecraft'
   },
   {
     id: "BB-CVT-FMBE",
     url: "https://github.com/Fairy-Oracle-Sanctuary/BB-CVT-FMBE",
-    image: 'images/BB-CVT-FMBE.png',
+    image: 'images/BB-CVT-FMBE.webp',
     tags: ["simulator", "Minecraft", "Command"],
     category: 'minecraft'
   },
   {
     id: "FMBE-Hub",
     url: "https://github.com/Fairy-Oracle-Sanctuary/FMBE-Hub",
-    image: 'images/FMBE-Hub.png',
+    image: 'images/FMBE-Hub.webp',
     tags: ["Minecraft", "Command"],
     category: 'minecraft'
   },
   {
     id: "Touhou-Chabangeki-Collect",
     url: "https://github.com/Fairy-Oracle-Sanctuary/Touhou-Chabangeki-Collect",
-    image: 'images/Touhou-Chabangeki-Collect.jpeg',
+    image: 'images/Touhou-Chabangeki-Collect.webp',
     tags: ["Touhou"],
     category: 'touhou'
   },
@@ -74,6 +81,7 @@ const projectsData = [
 
 const projectCategories = [
   { id: 'free-software', i18nKey: 'projects.category.freeSoftware' },
+  { id: 'game', i18nKey: 'projects.category.game' },
   { id: 'bot', i18nKey: 'projects.category.bot' },
   { id: 'ui', i18nKey: 'projects.category.ui' },
   { id: 'touhou', i18nKey: 'projects.category.touhou' },
@@ -94,7 +102,7 @@ function renderProjects() {
 
   const createCardHtml = (project) => {
     const imageHtml = project.image
-      ? `<div class="project-image-wrapper"><img class="project-image" src="${project.image}" alt="${project.id}"></div>`
+      ? `<div class="project-image-wrapper"><img class="project-image" src="${project.image}" alt="${project.id}" loading="lazy" decoding="async"></div>`
       : `<div class="project-image-wrapper"><div class="project-image-fallback" style="display: flex;">
           <svg viewBox="0 0 24 24" fill="currentColor">
             <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
@@ -216,10 +224,13 @@ const messages = {
     "projects.searchPlaceholder": "Search projects by name or tag...",
     "projects.noResults": "No projects found matching your criteria.",
     "projects.category.freeSoftware": "Free Software",
+    "projects.category.game": "Games",
     "projects.category.bot": "Bot Frameworks",
     "projects.category.ui": "UI Components",
     "projects.category.touhou": "Touhou Project",
     "projects.category.minecraft": "Minecraft Tools",
+    "projects.items.jyxsj.name": "Another Area & Arcknowledge",
+    "projects.items.jyxsj.desc": "A Touhou-like doujin STG game.",
     "projects.items.qtFluentWidgets.name": "Qt-Fluent-Widgets",
     "projects.items.qtFluentWidgets.desc": "A fluent design component library for Qt/PySide6.",
     "projects.items.pysideFluentWidgetsPro.name": "PySide6-Fluent-Widgets-Pro",
@@ -280,10 +291,13 @@ const messages = {
     "projects.searchPlaceholder": "按名称或标签搜索项目...",
     "projects.noResults": "没有找到符合条件的项目。",
     "projects.category.freeSoftware": "自由软件",
+    "projects.category.game": "游戏作品",
     "projects.category.bot": "机器人框架",
     "projects.category.ui": "UI 组件 / 界面库",
     "projects.category.touhou": "东方 Project",
     "projects.category.minecraft": "Minecraft 游戏工具",
+    "projects.items.jyxsj.name": "界域新识界",
+    "projects.items.jyxsj.desc": "东方类同人 STG 游戏。",
     "projects.items.qtFluentWidgets.name": "Qt-Fluent-Widgets",
     "projects.items.qtFluentWidgets.desc": "适用于 Qt 的 Fluent Design 组件库。",
     "projects.items.pysideFluentWidgetsPro.name": "PySide6-Fluent-Widgets-Pro",
@@ -344,10 +358,13 @@ const messages = {
     "projects.searchPlaceholder": "名前やタグでプロジェクトを検索...",
     "projects.noResults": "条件に一致するプロジェクトは見つかりませんでした。",
     "projects.category.freeSoftware": "フリーソフトウェア",
+    "projects.category.game": "ゲーム",
     "projects.category.bot": "ボットフレームワーク",
     "projects.category.ui": "UIコンポーネント",
     "projects.category.touhou": "東方Project",
     "projects.category.minecraft": "Minecraft ツール",
+    "projects.items.jyxsj.name": "界域新識界 (Another Area & Arcknowledge)",
+    "projects.items.jyxsj.desc": "東方系同人STGゲーム。",
     "projects.items.qtFluentWidgets.name": "Qt-Fluent-Widgets",
     "projects.items.qtFluentWidgets.desc": "Qt 用の Fluent Design コンポーネント ライブラリ。",
     "projects.items.pysideFluentWidgetsPro.name": "PySide6-Fluent-Widgets-Pro",
@@ -408,10 +425,13 @@ const messages = {
     "projects.searchPlaceholder": "이름이나 태그로 프로젝트 검색...",
     "projects.noResults": "조건에 맞는 프로젝트를 찾을 수 없습니다.",
     "projects.category.freeSoftware": "자유 소프트웨어",
+    "projects.category.game": "게임",
     "projects.category.bot": "봇 프레임워크",
     "projects.category.ui": "UI 구성 요소",
     "projects.category.touhou": "동방 프로젝트",
     "projects.category.minecraft": "Minecraft 도구",
+    "projects.items.jyxsj.name": "계역신식계 (Another Area & Arcknowledge)",
+    "projects.items.jyxsj.desc": "동방풍 동인 STG 게임.",
     "projects.items.qtFluentWidgets.name": "Qt-Fluent-Widgets",
     "projects.items.qtFluentWidgets.desc": "Qt용 Fluent Design 구성 요소 라이브러리.",
     "projects.items.pysideFluentWidgetsPro.name": "PySide6-Fluent-Widgets-Pro",
@@ -472,10 +492,13 @@ const messages = {
     "projects.searchPlaceholder": "Rechercher des projets par nom ou tag...",
     "projects.noResults": "Aucun projet trouvé correspondant à vos critères.",
     "projects.category.freeSoftware": "Logiciel Libre",
+    "projects.category.game": "Jeux",
     "projects.category.bot": "Frameworks Bot",
     "projects.category.ui": "Composants UI",
     "projects.category.touhou": "Touhou Project",
     "projects.category.minecraft": "Outils Minecraft",
+    "projects.items.jyxsj.name": "Another Area & Arcknowledge",
+    "projects.items.jyxsj.desc": "Un jeu STG doujin de style Touhou.",
     "projects.items.qtFluentWidgets.name": "Qt-Fluent-Widgets",
     "projects.items.qtFluentWidgets.desc": "Une bibliothèque de composants Fluent Design pour Qt.",
     "projects.items.pysideFluentWidgetsPro.name": "PySide6-Fluent-Widgets-Pro",
@@ -536,10 +559,13 @@ const messages = {
     "projects.searchPlaceholder": "Buscar proyectos por nombre o etiqueta...",
     "projects.noResults": "No se encontraron proyectos que coincidan con sus criterios.",
     "projects.category.freeSoftware": "Software Libre",
+    "projects.category.game": "Juegos",
     "projects.category.bot": "Frameworks de Bots",
     "projects.category.ui": "Componentes de UI",
     "projects.category.touhou": "Touhou Project",
     "projects.category.minecraft": "Herramientas de Minecraft",
+    "projects.items.jyxsj.name": "Another Area & Arcknowledge",
+    "projects.items.jyxsj.desc": "Un juego STG doujin al estilo Touhou.",
     "projects.items.qtFluentWidgets.name": "Qt-Fluent-Widgets",
     "projects.items.qtFluentWidgets.desc": "Una biblioteca de componentes Fluent Design para Qt.",
     "projects.items.pysideFluentWidgetsPro.name": "PySide6-Fluent-Widgets-Pro",
@@ -600,10 +626,13 @@ const messages = {
     "projects.searchPlaceholder": "Buscar projetos por nome ou tag...",
     "projects.noResults": "Nenhum projeto encontrado correspondente aos seus critérios.",
     "projects.category.freeSoftware": "Software Livre",
+    "projects.category.game": "Jogos",
     "projects.category.bot": "Frameworks de Bots",
     "projects.category.ui": "Componentes de UI",
     "projects.category.touhou": "Touhou Project",
     "projects.category.minecraft": "Ferramentas do Minecraft",
+    "projects.items.jyxsj.name": "Another Area & Arcknowledge",
+    "projects.items.jyxsj.desc": "Um jogo STG doujin no estilo Touhou.",
     "projects.items.qtFluentWidgets.name": "Qt-Fluent-Widgets",
     "projects.items.qtFluentWidgets.desc": "Uma biblioteca de componentes Fluent Design para Qt.",
     "projects.items.pysideFluentWidgetsPro.name": "PySide6-Fluent-Widgets-Pro",
@@ -664,10 +693,13 @@ const messages = {
     "projects.searchPlaceholder": "Projekte nach Name oder Tag suchen...",
     "projects.noResults": "Keine Projekte gefunden, die Ihren Kriterien entsprechen.",
     "projects.category.freeSoftware": "Freie Software",
+    "projects.category.game": "Spiele",
     "projects.category.bot": "Bot Frameworks",
     "projects.category.ui": "UI-Komponenten",
     "projects.category.touhou": "Touhou Project",
     "projects.category.minecraft": "Minecraft-Tools",
+    "projects.items.jyxsj.name": "Another Area & Arcknowledge",
+    "projects.items.jyxsj.desc": "Ein Doujin-STG-Spiel im Touhou-Stil.",
     "projects.items.qtFluentWidgets.name": "Qt-Fluent-Widgets",
     "projects.items.qtFluentWidgets.desc": "Eine Fluent-Design-Komponentenbibliothek für Qt.",
     "projects.items.pysideFluentWidgetsPro.name": "PySide6-Fluent-Widgets-Pro",
@@ -728,10 +760,13 @@ const messages = {
     "projects.searchPlaceholder": "नाम या टैग द्वारा परियोजनाएँ खोजें...",
     "projects.noResults": "आपके मानदंडों से मेल खाने वाली कोई परियोजना नहीं मिली।",
     "projects.category.freeSoftware": "मुक्त सॉफ़्टवेयर",
+    "projects.category.game": "गेम्स",
     "projects.category.bot": "बॉट फ्रेमवर्क",
     "projects.category.ui": "यूआई घटक",
     "projects.category.touhou": "तोहो प्रोजेक्ट",
     "projects.category.minecraft": "Minecraft टूल",
+    "projects.items.jyxsj.name": "Another Area & Arcknowledge",
+    "projects.items.jyxsj.desc": "Touhou-शैली का डौजिन STG गेम।",
     "projects.items.qtFluentWidgets.name": "Qt-Fluent-Widgets",
     "projects.items.qtFluentWidgets.desc": "Qt के लिए Fluent Design घटक पुस्तकालय।",
     "projects.items.pysideFluentWidgetsPro.name": "PySide6-Fluent-Widgets-Pro",
@@ -792,10 +827,13 @@ const messages = {
     "projects.searchPlaceholder": "Maghanap ng mga proyekto sa pamamagitan ng pangalan o tag...",
     "projects.noResults": "Walang nahanap na proyekto na tumutugma sa iyong pamantayan.",
     "projects.category.freeSoftware": "Libreng Software",
+    "projects.category.game": "Mga Laro",
     "projects.category.bot": "Mga Bot Framework",
     "projects.category.ui": "Mga Component ng UI",
     "projects.category.touhou": "Touhou Project",
     "projects.category.minecraft": "Mga Tool sa Minecraft",
+    "projects.items.jyxsj.name": "Another Area & Arcknowledge",
+    "projects.items.jyxsj.desc": "Isang Touhou-style na doujin STG na laro.",
     "projects.items.qtFluentWidgets.name": "Qt-Fluent-Widgets",
     "projects.items.qtFluentWidgets.desc": "Isang library ng bahagi ng Fluent Design para sa Qt.",
     "projects.items.pysideFluentWidgetsPro.name": "PySide6-Fluent-Widgets-Pro",
@@ -856,10 +894,13 @@ const messages = {
     "projects.searchPlaceholder": "Tìm kiếm dự án theo tên hoặc thẻ...",
     "projects.noResults": "Không tìm thấy dự án nào phù hợp với tiêu chí của bạn.",
     "projects.category.freeSoftware": "Phần mềm tự do",
+    "projects.category.game": "Trò chơi",
     "projects.category.bot": "Framework Bot",
     "projects.category.ui": "Thành phần UI",
     "projects.category.touhou": "Touhou Project",
     "projects.category.minecraft": "Công cụ Minecraft",
+    "projects.items.jyxsj.name": "Another Area & Arcknowledge",
+    "projects.items.jyxsj.desc": "Trò chơi STG doujin phong cách Touhou.",
     "projects.items.qtFluentWidgets.name": "Qt-Fluent-Widgets",
     "projects.items.qtFluentWidgets.desc": "Thư viện thành phần Fluent Design cho Qt.",
     "projects.items.pysideFluentWidgetsPro.name": "PySide6-Fluent-Widgets-Pro",
@@ -920,10 +961,13 @@ const messages = {
     "projects.searchPlaceholder": "Поиск проектов по имени или тегу...",
     "projects.noResults": "Проекты, соответствующие вашим критериям, не найдены.",
     "projects.category.freeSoftware": "Свободное ПО",
+    "projects.category.game": "Игры",
     "projects.category.bot": "Фреймворки для ботов",
     "projects.category.ui": "UI компоненты",
     "projects.category.touhou": "Touhou Project",
     "projects.category.minecraft": "Инструменты Minecraft",
+    "projects.items.jyxsj.name": "Another Area & Arcknowledge",
+    "projects.items.jyxsj.desc": "Додзин-STG игра в стиле Touhou.",
     "projects.items.qtFluentWidgets.name": "Qt-Fluent-Widgets",
     "projects.items.qtFluentWidgets.desc": "Библиотека компонентов Fluent Design для Qt.",
     "projects.items.pysideFluentWidgetsPro.name": "PySide6-Fluent-Widgets-Pro",
@@ -1000,16 +1044,25 @@ document.addEventListener('DOMContentLoaded', () => {
   // Language switcher
   const langBtn = document.getElementById('langBtn');
   const langDropdown = document.getElementById('langDropdown');
+  const langSwitcher = langBtn ? langBtn.closest('.language-switcher') : null;
   const currentLangSpan = document.getElementById('currentLang');
   const navToggle = document.getElementById('navToggle');
   const navMenu = document.getElementById('navMenu');
   const navbar = document.querySelector('.navbar');
+
+  const setLangDropdownOpen = (open) => {
+    if (!langDropdown || !langBtn) return;
+    langDropdown.classList.toggle('show', open);
+    langBtn.setAttribute('aria-expanded', String(open));
+    if (langSwitcher) langSwitcher.classList.toggle('open', open);
+  };
 
   const closeNavMenu = () => {
     if (!navbar || !navToggle) return;
     navbar.classList.remove('nav-open');
     navToggle.classList.remove('open');
     navToggle.setAttribute('aria-expanded', 'false');
+    setLangDropdownOpen(false);
   };
 
   if (navMenu) {
@@ -1025,9 +1078,7 @@ document.addEventListener('DOMContentLoaded', () => {
       navbar.classList.toggle('nav-open', willOpen);
       navToggle.classList.toggle('open', willOpen);
       navToggle.setAttribute('aria-expanded', String(willOpen));
-      if (!willOpen && langDropdown) {
-        langDropdown.classList.remove('show');
-      }
+      if (!willOpen) setLangDropdownOpen(false);
     });
 
     navMenu.querySelectorAll('.nav-link').forEach(link => {
@@ -1041,12 +1092,12 @@ document.addEventListener('DOMContentLoaded', () => {
     // Toggle dropdown
     langBtn.addEventListener('click', (e) => {
       e.stopPropagation();
-      langDropdown.classList.toggle('show');
+      setLangDropdownOpen(!langDropdown.classList.contains('show'));
     });
 
     // Close dropdown when clicking outside
     document.addEventListener('click', () => {
-      langDropdown.classList.remove('show');
+      setLangDropdownOpen(false);
       closeNavMenu();
     });
 
@@ -1056,21 +1107,16 @@ document.addEventListener('DOMContentLoaded', () => {
       option.addEventListener('click', () => {
         const newLocale = option.dataset.lang;
         if (newLocale !== currentLocale) {
-          // Update active state
           langOptions.forEach(opt => opt.classList.remove('active'));
           option.classList.add('active');
 
-          // Update current locale
           currentLocale = newLocale;
           localStorage.setItem('locale', newLocale);
 
-          // Update display
           currentLangSpan.textContent = languageNames[newLocale];
-
-          // Update all translatable elements
           updateTranslations();
         }
-        langDropdown.classList.remove('show');
+        setLangDropdownOpen(false);
       });
     });
   }
@@ -1083,7 +1129,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape') {
-      langDropdown?.classList.remove('show');
+      setLangDropdownOpen(false);
       closeNavMenu();
     }
   });
@@ -1195,6 +1241,24 @@ function initParticles() {
   }
 }
 
+const thanksExternalSVG = `<svg class="thanks-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+  <polyline points="15 3 21 3 21 9"/>
+  <line x1="10" y1="14" x2="21" y2="3"/>
+</svg>`;
+
+function safeHttpUrl(url) {
+  if (typeof url !== 'string') return '';
+  const trimmed = url.trim();
+  if (!trimmed) return '';
+  try {
+    const parsed = new URL(trimmed);
+    return parsed.protocol === 'https:' || parsed.protocol === 'http:' ? trimmed : '';
+  } catch (e) {
+    return '';
+  }
+}
+
 // Contributor data - add new contributors here
 const contributorsData = [
   { login: "baby2077" },
@@ -1211,7 +1275,7 @@ const contributorsData = [
   { login: "Happy2018New" },
   { login: "EasonMDR" },
   { login: "Ms-Yao" },
-  { name: "菠萝壹", bilibili: "34367536", image: "images/contributors/dbly.jpg" },
+  { name: "菠萝壹", bilibili: "34367536", image: "images/contributors/dbly.webp" },
 ];
 
 function renderContributors() {
@@ -1220,17 +1284,23 @@ function renderContributors() {
 
   grid.innerHTML = contributorsData.map(c => {
     if (c.bilibili) {
-      // Bilibili account
+      const safeName = escapeHtml(c.name);
       return `
-        <a href="https://space.bilibili.com/${c.bilibili}" target="_blank" class="contributor-avatar" data-tooltip="${c.name}">
-          <img src="${c.image}" alt="${c.name}" loading="lazy">
+        <a href="https://space.bilibili.com/${encodeURIComponent(c.bilibili)}" target="_blank" rel="noopener noreferrer" class="person-card" data-tooltip="${safeName}">
+          <span class="contributor-avatar">
+            <img src="${c.image}" alt="${safeName}" loading="lazy" decoding="async" width="60" height="60">
+          </span>
+          <span class="person-name">${safeName}</span>
         </a>
       `;
     } else {
-      // GitHub account
+      const safeLogin = escapeHtml(c.login);
       return `
-        <a href="https://github.com/${c.login}" target="_blank" class="contributor-avatar" data-tooltip="${c.login}">
-          <img src="https://avatars.githubusercontent.com/${c.login}" alt="${c.login}" loading="lazy">
+        <a href="https://github.com/${encodeURIComponent(c.login)}" target="_blank" rel="noopener noreferrer" class="person-card" data-tooltip="${safeLogin}">
+          <span class="contributor-avatar">
+            <img src="https://avatars.githubusercontent.com/${encodeURIComponent(c.login)}?s=120" alt="${safeLogin}" loading="lazy" decoding="async" width="60" height="60">
+          </span>
+          <span class="person-name">${safeLogin}</span>
         </a>
       `;
     }
@@ -1239,12 +1309,12 @@ function renderContributors() {
 
 // Supporters data - Discord friends who share our spirit
 const supportersData = [
-  { name: "AxisesEMG(China)", image: "images/contributors/axisesemg.jpg" },
-  { name: "Saloth Sar(China)", image: "images/contributors/salothsar.jpg" },
-  { name: "Pea Smoothie(China)", image: "images/contributors/peasmoothie.jpg" },
-  { name: "awedwd(China)", image: "images/contributors/awedwd.jpg" },
-  { name: "AI(China)", image: "images/contributors/ai.png" },
-  { name: "Starry July Sorrow(China)", image: "images/contributors/star.jpg" },
+  { name: "AxisesEMG(China)", image: "images/contributors/axisesemg.webp" },
+  { name: "Saloth Sar(China)", image: "images/contributors/salothsar.webp" },
+  { name: "Pea Smoothie(China)", image: "images/contributors/peasmoothie.webp" },
+  { name: "awedwd(China)", image: "images/contributors/awedwd.webp" },
+  { name: "AI(China)", image: "images/contributors/ai.webp" },
+  { name: "Starry July Sorrow(China)", image: "images/contributors/star.webp" },
   { name: "jeanmajid(Germany)", image: "images/contributors/jeanmajid.webp" },
   { name: "Base(Japan)", image: "images/contributors/base.webp" },
   { name: "Strs2(Japan)", image: "images/contributors/strs2.webp" },
@@ -1257,25 +1327,32 @@ function renderSupporters() {
   const grid = document.getElementById('supporters-grid');
   if (!grid) return;
 
-  grid.innerHTML = supportersData.map(s => `
-    <div class="contributor-avatar supporter" data-tooltip="${s.name}">
-      <img src="${s.image}" alt="${s.name}" loading="lazy">
-    </div>
-  `).join('');
+  grid.innerHTML = supportersData.map(s => {
+    const safeFull = escapeHtml(s.name);
+    const shortName = escapeHtml(s.name.replace(/\([^)]*\)$/, '').trim());
+    return `
+      <div class="person-card" data-tooltip="${safeFull}">
+        <span class="contributor-avatar">
+          <img src="${s.image}" alt="${safeFull}" loading="lazy" decoding="async" width="60" height="60">
+        </span>
+        <span class="person-name">${shortName}</span>
+      </div>
+    `;
+  }).join('');
 }
 
 // Thanks data - organizations and communities we want to thank
-// type: 'github' = GitHub org (auto avatar + link), 'community' = local image, no link
 const thanksData = [
   { type: "github", name: "YingLunTown & DreamLand Development Group", github: "YingLunTown-DreamLand" },
   { type: "github", name: "Minecraft Muti-Media Organization", github: "TriM-Organization" },
   { type: "github", name: "Command_Simulator", github: "missing244" },
   { type: "community", name: "Bedrock Commands Community", image: "images/teams/bcc.webp" },
   { type: "community", name: "コマンダーの集い", image: "images/teams/japancc.webp" },
-  { type: "community", name: "MCBE动画研究室", image: "images/teams/mcbea.png" },
-  { type: "community", name: "萌芽工作室", image: "images/teams/my.png" },
-  { type: "community", name: "海龟壳工作室", image: "images/teams/hgk.png" },
-  { type: "community", name: "幻想入的观测所", image: "images/teams/gcs.png" },
+  { type: "community", name: "MCBE动画研究室", image: "images/teams/mcbea.webp" },
+  { type: "community", name: "萌芽工作室", image: "images/teams/my.webp" },
+  { type: "community", name: "海龟壳工作室", image: "images/teams/hgk.webp" },
+  { type: "community", name: "幻想入的观测所", image: "images/teams/gcs.webp" },
+  { type: "community", name: "观界社", image: "images/teams/guanjieshe.webp" },
 ];
 
 function renderThanks() {
@@ -1283,16 +1360,20 @@ function renderThanks() {
   if (!grid) return;
 
   grid.innerHTML = thanksData.map(t => {
+    const safeName = escapeHtml(t.name);
     if (t.type === 'github') {
       return `
-        <a href="https://github.com/${t.github}" target="_blank" class="contributor-avatar" data-tooltip="${t.name}">
-          <img src="https://avatars.githubusercontent.com/${t.github}" alt="${t.name}" loading="lazy">
+        <a href="https://github.com/${encodeURIComponent(t.github)}" target="_blank" rel="noopener noreferrer" class="thanks-card">
+          <img class="thanks-avatar" src="https://avatars.githubusercontent.com/${encodeURIComponent(t.github)}?s=80" alt="${safeName}" loading="lazy" decoding="async" width="36" height="36">
+          <span>${safeName}</span>
+          ${thanksExternalSVG}
         </a>
       `;
     } else {
       return `
-        <div class="contributor-avatar supporter" data-tooltip="${t.name}">
-          <img src="${t.image}" alt="${t.name}" loading="lazy">
+        <div class="thanks-card">
+          <img class="thanks-avatar" src="${t.image}" alt="${safeName}" loading="lazy" decoding="async" width="36" height="36">
+          <span>${safeName}</span>
         </div>
       `;
     }
@@ -1301,7 +1382,16 @@ function renderThanks() {
 
 // Sponsors - fetched from the Afdian (爱发电) API via the Cloudflare Pages Function /api/sponsors
 const AFDIAN_SPONSOR_URL = 'https://ifdian.net/a/Fairy_ora_san';
-const SPONSOR_REFRESH_MS = 5 * 60 * 1000; // 每 5 分钟自动刷新一次
+const SPONSOR_REFRESH_MS = 5 * 60 * 1000;
+
+function renderSponsorSkeletons(grid) {
+  grid.innerHTML = Array.from({ length: 4 }, () => `
+    <div class="sponsor-skeleton" aria-hidden="true">
+      <div class="skeleton-circle"></div>
+      <div class="skeleton-line"></div>
+    </div>
+  `).join('');
+}
 
 function renderSponsorGrid(list) {
   const grid = document.getElementById('sponsors-grid');
@@ -1309,28 +1399,39 @@ function renderSponsorGrid(list) {
   if (!list || !list.length) {
     const text = (messages[currentLocale] && messages[currentLocale]['contributors.sponsorsEmpty']) ||
       'No sponsors yet. Be the first to support us on Afdian!';
-    grid.innerHTML = `<div class="sponsors-empty" data-i18n="contributors.sponsorsEmpty">${text}</div>`;
+    grid.innerHTML = `<div class="sponsors-empty" data-i18n="contributors.sponsorsEmpty">${escapeHtml(text)}</div>`;
     return;
   }
-  grid.innerHTML = list.map(s => `
-    <a href="${AFDIAN_SPONSOR_URL}" target="_blank" class="contributor-avatar supporter" data-tooltip="${escapeHtml(s.user.name)}">
-      <img src="${s.user.avatar}" alt="${escapeHtml(s.user.name)}" loading="lazy">
-    </a>
-  `).join('');
+  grid.innerHTML = list.map(s => {
+    const safeName = escapeHtml(s.user?.name || 'Sponsor');
+    const avatarSrc = safeHttpUrl(s.user?.avatar) || 'images/icon_128X128.png';
+    return `
+      <a href="${AFDIAN_SPONSOR_URL}" target="_blank" rel="noopener noreferrer" class="person-card" data-tooltip="${safeName}">
+        <span class="contributor-avatar">
+          <img src="${avatarSrc}" alt="${safeName}" loading="lazy" decoding="async" width="60" height="60">
+        </span>
+        <span class="person-name">${safeName}</span>
+      </a>
+    `;
+  }).join('');
 }
 
 async function renderSponsors() {
   const grid = document.getElementById('sponsors-grid');
   if (!grid) return;
 
+  renderSponsorSkeletons(grid);
+
   let lastKey = '';
   const update = async (silent) => {
+    if (silent && document.hidden) return;
     try {
       const res = await fetch('/api/sponsors');
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
       const list = data && data.data && data.data.list;
       const key = JSON.stringify(list || []);
-      if (key === lastKey) return; // 数据未变化，避免闪烁
+      if (key === lastKey && lastKey !== '') return;
       lastKey = key;
       renderSponsorGrid(list);
     } catch (e) {
@@ -1339,7 +1440,6 @@ async function renderSponsors() {
   };
 
   await update(false);
-  // 自动轮询，有新赞助者时无需手动刷新页面即可显示
   setInterval(() => update(true), SPONSOR_REFRESH_MS);
 }
 
