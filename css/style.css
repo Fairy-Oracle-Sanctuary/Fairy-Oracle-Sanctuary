@@ -647,6 +647,15 @@ img {
   text-underline-offset: 0.12em;
 }
 
+.hero-description {
+  max-width: 46rem;
+  margin: 1.125rem auto 0;
+  font-size: clamp(0.875rem, 1.15vw, 1rem);
+  line-height: 1.75;
+  color: var(--secondary);
+  text-wrap: balance;
+}
+
 .hero-actions {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, auto));
