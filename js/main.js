@@ -205,7 +205,6 @@ const messages = {
     "nav.projects": "Projects",
     "nav.contributors": "Contributors",
     "hero.title": 'Connect The World with <span class="accent underline">Goodwill</span>',
-    "hero.description": "Tianjige (Fairy Oracle Sanctuary) is a developer collective with the spirit of free software at its core and open-source collaboration as its method, and also a Touhou Project fan circle.",
     "hero.exploreButton": "Explore Repositories",
     "hero.manifestoButton": "Our Manifesto",
     "hero.discordButton": "Join Discord",
@@ -272,7 +271,6 @@ const messages = {
     "nav.projects": "项目",
     "nav.contributors": "贡献者",
     "hero.title": 'Connect The World with <span class="accent underline">Goodwill</span>',
-    "hero.description": "天机阁 (Fairy Oracle Sanctuary) 是一个以自由软件精神为内核、以开源协作为方式的开发者团体&东方Project同人社团。",
     "hero.exploreButton": "探索仓库",
     "hero.manifestoButton": "阅读简章",
     "hero.discordButton": "加入 Discord",
@@ -339,7 +337,6 @@ const messages = {
     "nav.projects": "プロジェクト",
     "nav.contributors": "貢献者",
     "hero.title": 'Connect The World with <span class="accent underline">Goodwill</span>',
-    "hero.description": "天机阁 (Fairy Oracle Sanctuary) は、自由ソフトウェアの精神を核とし、オープンソースのコラボレーションを手法とする開発者集団であり、東方Project同人サークルでもあります。",
     "hero.exploreButton": "リポジトリを探索",
     "hero.manifestoButton": "私たちのマニフェスト",
     "hero.discordButton": "Discord に参加",
@@ -406,7 +403,6 @@ const messages = {
     "nav.projects": "프로젝트",
     "nav.contributors": "기여자",
     "hero.title": 'Connect The World with <span class="accent underline">Goodwill</span>',
-    "hero.description": "천기각 (Fairy Oracle Sanctuary)은 자유 소프트웨어 정신을 핵심으로 하고 오픈 소스 협업을 방법으로 하는 개발자 집단이자 동방Project 동인 서클이기도 합니다.",
     "hero.exploreButton": "저장소 탐색",
     "hero.manifestoButton": "우리의 매니페스토",
     "hero.discordButton": "Discord 참여",
@@ -473,7 +469,6 @@ const messages = {
     "nav.projects": "Projets",
     "nav.contributors": "Contributeurs",
     "hero.title": 'Connect The World with <span class="accent underline">Goodwill</span>',
-    "hero.description": "天机阁 (Fairy Oracle Sanctuary) est un collectif de développeurs dont le noyau est l’esprit du logiciel libre et la méthode est la collaboration open source, et c’est aussi un cercle de fans de Touhou Project.",
     "hero.exploreButton": "Explorer les dépôts",
     "hero.manifestoButton": "Notre manifeste",
     "hero.discordButton": "Rejoindre Discord",
@@ -540,7 +535,6 @@ const messages = {
     "nav.projects": "Proyectos",
     "nav.contributors": "Colaboradores",
     "hero.title": 'Connect The World with <span class="accent underline">Goodwill</span>',
-    "hero.description": "天机阁 (Fairy Oracle Sanctuary) es un colectivo de desarrolladores con el espíritu del software libre como núcleo y la colaboración en código abierto como método, y también es un círculo de fans de Touhou Project.",
     "hero.exploreButton": "Explorar repositorios",
     "hero.manifestoButton": "Nuestro manifiesto",
     "hero.discordButton": "Unirse a Discord",
@@ -607,7 +601,6 @@ const messages = {
     "nav.projects": "Projetos",
     "nav.contributors": "Colaboradores",
     "hero.title": 'Connect The World with <span class="accent underline">Goodwill</span>',
-    "hero.description": "天机阁 (Fairy Oracle Sanctuary) é um coletivo de desenvolvedores com o espírito do software livre como núcleo e a colaboração em código aberto como método, e também é um círculo de fãs de Touhou Project.",
     "hero.exploreButton": "Explorar repositórios",
     "hero.manifestoButton": "Nosso manifesto",
     "hero.discordButton": "Entrar no Discord",
@@ -674,7 +667,6 @@ const messages = {
     "nav.projects": "Projekte",
     "nav.contributors": "Mitwirkende",
     "hero.title": 'Connect The World with <span class="accent underline">Goodwill</span>',
-    "hero.description": "天机阁 (Fairy Oracle Sanctuary) ist ein Entwicklerkollektiv mit dem Geist freier Software als Kern und Open-Source-Zusammenarbeit als Methode, und es ist auch ein Touhou Project-Fan-Kreis.",
     "hero.exploreButton": "Repositories erkunden",
     "hero.manifestoButton": "Unser Manifest",
     "hero.discordButton": "Discord beitreten",
@@ -741,7 +733,6 @@ const messages = {
     "nav.projects": "परियोजनाएँ",
     "nav.contributors": "योगदानकर्ता",
     "hero.title": 'Connect The World with <span class="accent underline">Goodwill</span>',
-    "hero.description": "天机阁 (Fairy Oracle Sanctuary) एक डेवलपर सामूहिक है जिसका मूल स्वतंत्र सॉफ़्टवेयर की भावना है और ओपन-सोर्स सहयोग इसकी विधि है, और यह Touhou Project का एक फैन सर्कल भी है।",
     "hero.exploreButton": "रिपॉजिटरी खोजें",
     "hero.manifestoButton": "हमारा घोषणापत्र",
     "hero.discordButton": "Discord से जुड़ें",
@@ -808,7 +799,6 @@ const messages = {
     "nav.projects": "Mga Proyekto",
     "nav.contributors": "Mga Kontribyutor",
     "hero.title": 'Connect The World with <span class="accent underline">Goodwill</span>',
-    "hero.description": "天机阁 (Fairy Oracle Sanctuary) ay isang kolektibo ng mga developer na may diwa ng malayang software sa panggitnang at open-source na pakikipagtulungan bilang pamamaraan, at isa rin itong fan circle ng Touhou Project.",
     "hero.exploreButton": "Tuklasin ang mga repositoryo",
     "hero.manifestoButton": "Aming Manifesto",
     "hero.discordButton": "Sumali sa Discord",
@@ -875,7 +865,6 @@ const messages = {
     "nav.projects": "Dự án",
     "nav.contributors": "Người đóng góp",
     "hero.title": 'Connect The World with <span class="accent underline">Goodwill</span>',
-    "hero.description": "天机阁 (Fairy Oracle Sanctuary) là một tập thể nhà phát triển lấy tinh thần phần mềm tự do làm cốt lõi và hợp tác mã nguồn mở làm phương pháp, và cũng là một nhóm fan của Touhou Project.",
     "hero.exploreButton": "Khám phá kho lưu trữ",
     "hero.manifestoButton": "Tuyên ngôn của chúng tôi",
     "hero.discordButton": "Tham gia Discord",
@@ -942,7 +931,6 @@ const messages = {
     "nav.projects": "Проекты",
     "nav.contributors": "Участники",
     "hero.title": 'Connect The World with <span class="accent underline">Goodwill</span>',
-    "hero.description": "天机阁 (Fairy Oracle Sanctuary) — это коллектив разработчиков, чьим стержнем является дух свободного ПО, а методом — сотрудничество в открытом исходном коде, и это также фэндомный круг Touhou Project.",
     "hero.exploreButton": "Исследовать репозитории",
     "hero.manifestoButton": "Наш манифест",
     "hero.discordButton": "Присоединиться к Discord",
@@ -1157,26 +1145,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
   updateTranslations();
-
-  // Theme toggle
-  const themeToggle = document.getElementById('themeToggle');
-  const savedTheme = localStorage.getItem('theme');
-  
-  // Apply saved theme or detect system preference
-  if (savedTheme) {
-    document.documentElement.setAttribute('data-theme', savedTheme);
-  } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-    document.documentElement.setAttribute('data-theme', 'dark');
-  }
-
-  if (themeToggle) {
-    themeToggle.addEventListener('click', () => {
-      const currentTheme = document.documentElement.getAttribute('data-theme');
-      const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', newTheme);
-      localStorage.setItem('theme', newTheme);
-    });
-  }
 
   // Render projects
   renderProjects();
